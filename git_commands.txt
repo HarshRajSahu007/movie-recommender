@@ -3,4 +3,5 @@ git add .
 git commit -m "Movie recommender: model, FastAPI backend, Streamlit frontend"
 git branch -M main
 git remote add origin https://github.com/<your-username>/movie-recommender.git
+git merge origin/main --allow-unrelated-histories
 git push -u origin main
